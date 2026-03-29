@@ -1,0 +1,128 @@
+[
+  {
+    "file": "/Users/georgyginzburg/Projects/SAT/minisat/core/Main.cc",
+    "arguments": [
+      "c++",
+      "-Wall",
+      "-Wno-parentheses",
+      "-I..",
+      "-D",
+      "__STDC_LIMIT_MACROS",
+      "-D",
+      "__STDC_FORMAT_MACROS",
+      "-I..",
+      "/Users/georgyginzburg/Projects/SAT/minisat/core/Main.cc",
+      "-MM"
+    ],
+    "directory": "/Users/georgyginzburg/Projects/SAT/minisat/core"
+  },
+  {
+    "file": "/Users/georgyginzburg/Projects/SAT/minisat/core/Solver.cc",
+    "arguments": [
+      "c++",
+      "-Wall",
+      "-Wno-parentheses",
+      "-I..",
+      "-D",
+      "__STDC_LIMIT_MACROS",
+      "-D",
+      "__STDC_FORMAT_MACROS",
+      "-I..",
+      "/Users/georgyginzburg/Projects/SAT/minisat/core/Solver.cc",
+      "-MM"
+    ],
+    "directory": "/Users/georgyginzburg/Projects/SAT/minisat/core"
+  },
+  {
+    "file": "/Users/georgyginzburg/Projects/SAT/minisat/core/Main.cc",
+    "arguments": [
+      "c++",
+      "-Wall",
+      "-Wno-parentheses",
+      "-I..",
+      "-D",
+      "__STDC_LIMIT_MACROS",
+      "-D",
+      "__STDC_FORMAT_MACROS",
+      "-O3",
+      "-g",
+      "-D",
+      "DEBUG",
+      "-c",
+      "-o",
+      "/Users/georgyginzburg/Projects/SAT/minisat/core/Main.o",
+      "/Users/georgyginzburg/Projects/SAT/minisat/core/Main.cc"
+    ],
+    "directory": "/Users/georgyginzburg/Projects/SAT/minisat/core",
+    "output": "/Users/georgyginzburg/Projects/SAT/minisat/core/Main.o"
+  },
+  {
+    "file": "/Users/georgyginzburg/Projects/SAT/minisat/core/Solver.cc",
+    "arguments": [
+      "c++",
+      "-Wall",
+      "-Wno-parentheses",
+      "-I..",
+      "-D",
+      "__STDC_LIMIT_MACROS",
+      "-D",
+      "__STDC_FORMAT_MACROS",
+      "-O3",
+      "-g",
+      "-D",
+      "DEBUG",
+      "-c",
+      "-o",
+      "/Users/georgyginzburg/Projects/SAT/minisat/core/Solver.o",
+      "/Users/georgyginzburg/Projects/SAT/minisat/core/Solver.cc"
+    ],
+    "directory": "/Users/georgyginzburg/Projects/SAT/minisat/core",
+    "output": "/Users/georgyginzburg/Projects/SAT/minisat/core/Solver.o"
+  },
+  {
+    "file": "../utils/Options.cc",
+    "arguments": [
+      "c++",
+      "-Wall",
+      "-Wno-parentheses",
+      "-I..",
+      "-D",
+      "__STDC_LIMIT_MACROS",
+      "-D",
+      "__STDC_FORMAT_MACROS",
+      "-O3",
+      "-g",
+      "-D",
+      "DEBUG",
+      "-c",
+      "-o",
+      "../utils/Options.o",
+      "../utils/Options.cc"
+    ],
+    "directory": "/Users/georgyginzburg/Projects/SAT/minisat/core",
+    "output": "../utils/Options.o"
+  },
+  {
+    "file": "../utils/System.cc",
+    "arguments": [
+      "c++",
+      "-Wall",
+      "-Wno-parentheses",
+      "-I..",
+      "-D",
+      "__STDC_LIMIT_MACROS",
+      "-D",
+      "__STDC_FORMAT_MACROS",
+      "-O3",
+      "-g",
+      "-D",
+      "DEBUG",
+      "-c",
+      "-o",
+      "../utils/System.o",
+      "../utils/System.cc"
+    ],
+    "directory": "/Users/georgyginzburg/Projects/SAT/minisat/core",
+    "output": "../utils/System.o"
+  }
+]
